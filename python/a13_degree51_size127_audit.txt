@@ -1,0 +1,2 @@
+# internal case seed variables clauses actions dimacs_sha256 proof_sha256
+0 1 54 31664 368424 3406692 b00edf2957a2c491c738412f7287ec6e75be2493ac5f6ab0e87d9e91d31759b3 7dc26eaa68259d38579cffcd353d4ec54a741ce9309d358bc996c00a7c3edfac
