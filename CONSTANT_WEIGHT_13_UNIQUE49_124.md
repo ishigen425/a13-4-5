@@ -69,7 +69,7 @@ in the remaining unique-degree-49 case must meet at least two pairs
 of degree 17. In a rooted search with the degree-49 point $a$ and
 degree-48 point $q$, the arm through $q$ must attain
 $17-d(a,q,i)$ for at least $2-[d(a,q)=17]$ of the remaining points
-$i$. [Lean verifies the incidence and deficit arithmetic](LeanStudy/A13Degree48.lean).
+$i$. [Lean verifies the incidence and deficit arithmetic](A13Packing/A13Degree48.lean).
 
 ## Joining with the full degree-48 catalogue
 
@@ -129,7 +129,7 @@ The regular catalogue comes from the separate degree-48 leave search.
 set -eu
 work=.lake/a13-near-regular-replay
 mkdir -p "$work"
-lake env lean LeanStudy/A13Degree48.lean
+lake env lean A13Packing/A13Degree48.lean
 g++ -O3 -std=c++20 python/a13_degree48_leaves.cpp -o "$work/leaves"
 g++ -O3 -std=c++20 python/a13_degree48_normalize.cpp -o "$work/normalize"
 g++ -O3 -std=c++20 python/a13_high_link_enumerate.cpp -o "$work/decompose"

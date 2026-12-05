@@ -1,5 +1,7 @@
 # The exact value of $A(13,4,5)$
 
+[日本語の解説](README.ja.md)
+
 **$A(13,4,5)=123$.** The maximum family of five-element subsets of a
 13-point set in which each four-element subset occurs at most once has 123
 members. Equivalently, a binary code of length 13, constant weight 5 and
@@ -33,7 +35,7 @@ along with the commands to regenerate it independently.
 
 | Proof stage | Record |
 | --- | --- |
-| 123-word construction and shortening check | [Lean declarations](LeanStudy/ConstantWeight13.lean) |
+| 123-word construction and shortening check | [Lean declarations](A13Packing/ConstantWeight13.lean) |
 | Degrees 51 and 50 at size 124 | [Degree 51](STEINER13_OCTAHEDRAL.md#excluding-a-degree-51-point-at-size-124-and-above), [degree 50](python/a13_degree50_size124_audit.txt) |
 | Degree 49 at size 124 | [Proof and replay](CONSTANT_WEIGHT_13_UNIQUE49_124.md), [mixed-search audit](python/a13_degree49_rich_join_audit.txt) |
 | Maximum degree 48 at size 124 | [Pair-degree-17 audit](python/a13_degree48_join17_audit.txt), [pair-degree-16 audit](python/a13_degree48_join16_audit.txt) |

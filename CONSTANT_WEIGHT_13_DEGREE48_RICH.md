@@ -39,7 +39,7 @@ even graph with four edges, so it is a 4-cycle. There are 370 allowed
 4-cycles, since each must avoid the fixed matching. The
 [catalogue search](python/a13_degree48_rich.cpp) exhausts all these
 triangle decompositions, using only triangles from admissible
-quadruples through \(x\). [Lean checks the edge counts](LeanStudy/A13Structure.lean).
+quadruples through \(x\). [Lean checks the edge counts](A13Packing/A13Structure.lean).
 
 After fixing those quadruples the search selects the remaining 18 or
 19 quadruples avoiding \(x\). Compatibility is intersection at most

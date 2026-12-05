@@ -3,7 +3,7 @@
 **\(A(13,4,5)=123\).** In set terms, a packing on 13 points consists
 of five-subsets with no repeated four-subset. The
 [published 123-word witness](https://aeb.win.tue.nl/codes/cwc/d4/a13.4.5.123H)
-is checked in [Lean](LeanStudy/ConstantWeight13.lean). The upper bound
+is checked in [Lean](A13Packing/ConstantWeight13.lean). The upper bound
 uses the published length-12 classification and the exhaustive searches
 described below. The November 2026 preprint records the previous range
 123–129. [Token graphs of stars, Appendix B](https://arxiv.org/html/2611.11191v1#A2).
@@ -90,13 +90,13 @@ Lean's LRAT checker accepted the two refutations. Explicit 38-word
 extensions provide the matching lower bounds.
 
 ~~~sh
-lake build LeanStudy.SteinerDesign
-lake env lean LeanStudy/ConstantWeight13.lean
+lake build A13Packing.SteinerDesign
+lake env lean A13Packing/ConstantWeight13.lean
 work=.lake/a13/replay-shortening
 mkdir -p "$work"
 python3 -B python/a13_optimal_shortening.py "$work"
 for label in brouwer80 switched80; do
-  lake env lean --run LeanStudy/SteinerLRAT.lean "$work/$label-extend39.cnf" \
+  lake env lean --run A13Packing/SteinerLRAT.lean "$work/$label-extend39.cnf" \
     "python/a13_witnesses/$label-extend39.lrat"
 done
 ~~~
@@ -134,7 +134,7 @@ See the [double degree-51 search](STEINER13_OCTAHEDRAL.md#two-degree-51-points).
 The total degree sum is 635. The remaining profiles are eleven degree-49
 points and two degree-48 points, nine degree-49 and three degree-48 points
 with a degree-50 point, or eight degree-49 and four degree-48 points with
-a degree-51 point. [Lean arithmetic](LeanStudy/A13Structure.lean).
+a degree-51 point. [Lean arithmetic](A13Packing/A13Structure.lean).
 
 In the first profile some pair of degree-49 points has pair degree 17.
 There are 55 pairs among the eleven degree-49 points and their deficits

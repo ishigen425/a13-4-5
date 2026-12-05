@@ -268,7 +268,7 @@ to block every potential addition through the distinguished old point,
 including proposed pentads through the degree-50 point. For the latter,
 if no fixed block already gives a conflict through the old point,
 an off-root block through it must cover the proposed ordinary four-face.
-[Lean checks the incidence arithmetic](LeanStudy/A13Structure.lean).
+[Lean checks the incidence arithmetic](A13Packing/A13Structure.lean).
 
 All 130 exceptional and 110 regular tasks exhausted without a packing.
 The search visited 13,944,067,690 arm nodes, checked 427,112 completed
@@ -327,7 +327,7 @@ work=.lake/a13/high-links-replay
 python3 -B python/a13_degree50_projection.py "$work"
 tar -xJf python/a13_witnesses/degree50-obstructions.tar.xz -C "$work"
 for proof in "$work"/*.lrat; do
-  lake env lean --run LeanStudy/SteinerLRAT.lean "${proof%.lrat}.cnf" "$proof"
+  lake env lean --run A13Packing/SteinerLRAT.lean "${proof%.lrat}.cnf" "$proof"
 done
 ```
 
@@ -351,7 +351,7 @@ for row in 37:8 37:10 38:8 38:10 40:8; do
   status=0
   "$CADICAL" -q -c 250000 --seed=7109 --lrat "$case.cnf" "$case.lrat" || status=$?
   test "$status" -eq 20
-  lake env lean --run LeanStudy/SteinerLRAT.lean "$case.cnf" "$case.lrat"
+  lake env lean --run A13Packing/SteinerLRAT.lean "$case.cnf" "$case.lrat"
 done
 ~~~
 

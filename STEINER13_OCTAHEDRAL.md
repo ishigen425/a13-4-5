@@ -49,7 +49,7 @@ The internal quads in each six-set can only be unions of two of its
 three opposite pairs. For fixed \(k\in\{0,1,2,3\}\), permutations of
 the three opposite pairs can normalize their selected internal
 quads. These are four exact cases for testing an extension with a
-degree-51 point. [Lean arithmetic](LeanStudy/A13Structure.lean)
+degree-51 point. [Lean arithmetic](A13Packing/A13Structure.lean)
 
 ## Classifying all degree-51 links
 
@@ -121,7 +121,7 @@ degrees at most 49. Each old point already belongs to 17 root
 blocks, so its off-root degree is at most 32. There are 76 off-root
 blocks, giving degree sum 380. Thus a link for which five old
 points have off-root degree at most 31 cannot occur.
-[Lean arithmetic](LeanStudy/A13Structure.lean)
+[Lean arithmetic](A13Packing/A13Structure.lean)
 
 At an old point, 160 candidate off-root blocks avoid the fixed link.
 The exact subproblem asks for 32 of them with disjoint four-faces.
@@ -152,7 +152,7 @@ while read -r internal case vertex orbit seed variables clauses actions dimacs p
   "$CADICAL" -q --lrat --seed="$seed" "$file.cnf" "$file.lrat" || status=$?
   test "$status" -eq 20 || exit 1
   test "$(sha256sum "$file.lrat" | cut -d' ' -f1)" = "$proof" || exit 1
-  replay=$(lake env lean --run LeanStudy/SteinerLRAT.lean "$file.cnf" "$file.lrat") || exit 1
+  replay=$(lake env lean --run A13Packing/SteinerLRAT.lean "$file.cnf" "$file.lrat") || exit 1
   printf '%s\n' "$replay" | rg -xF "Read $actions proof actions" || exit 1
   rm -f "$file.cnf" "$file.lrat"
 done < python/a13_degree51_caps_audit.txt
@@ -190,7 +190,7 @@ points have degree 31 or 32 at size 124, and at least five at size 125.
 Orbit unions covering ten and eight labels respectively must hit these
 points. Branch on both degrees at the chosen label, with \(n-51-d_q\)
 pentads avoiding it.
-[Arithmetic checks in Lean](LeanStudy/A13Structure.lean)
+[Arithmetic checks in Lean](A13Packing/A13Structure.lean)
 
 All 384 off-root candidates avoid the 51 rooted quadruples. Two
 rooted quadruples cannot be contained in the same pentad, so the
@@ -264,7 +264,7 @@ CADICAL="$(lean --print-prefix)/bin/cadical"
 status=0
 "$CADICAL" -q --lrat --seed=54 "$work/link.cnf" "$work/link.lrat" || status=$?
 test "$status" -eq 20 || exit 1
-lake env lean --run LeanStudy/SteinerLRAT.lean "$work/link.cnf" "$work/link.lrat"
+lake env lean --run A13Packing/SteinerLRAT.lean "$work/link.cnf" "$work/link.lrat"
 ~~~
 
 ## Changes through one point of the 123-word code
@@ -293,7 +293,7 @@ while read -r record seed variables clauses actions dimacs proof; do
   "$CADICAL" -q --lrat --seed="$seed" "$file.cnf" "$file.lrat" || status=$?
   test "$status" -eq 20 || exit 1
   test "$(sha256sum "$file.lrat" | cut -d' ' -f1)" = "$proof" || exit 1
-  replay=$(lake env lean --run LeanStudy/SteinerLRAT.lean "$file.cnf" "$file.lrat") || exit 1
+  replay=$(lake env lean --run A13Packing/SteinerLRAT.lean "$file.cnf" "$file.lrat") || exit 1
   printf '%s\n' "$replay" | rg -xF "Read $actions proof actions" || exit 1
   rm -f "$file.cnf" "$file.lrat"
 done < python/a13_octahedral_audit.txt
@@ -344,7 +344,7 @@ while read -r case seed variables clauses actions dimacs proof; do
   "$CADICAL" -q --lrat --seed="$seed" "$file.cnf" "$file.lrat" || status=$?
   test "$status" -eq 20 || exit 1
   test "$(sha256sum "$file.lrat" | cut -d' ' -f1)" = "$proof" || exit 1
-  replay=$(lake env lean --run LeanStudy/SteinerLRAT.lean "$file.cnf" "$file.lrat") || exit 1
+  replay=$(lake env lean --run A13Packing/SteinerLRAT.lean "$file.cnf" "$file.lrat") || exit 1
   printf '%s\n' "$replay" | rg -xF "Read $actions proof actions" || exit 1
   rm -f "$file.cnf" "$file.lrat"
 done < python/a13_orbit_packing_audit.txt

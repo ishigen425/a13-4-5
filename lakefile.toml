@@ -1,5 +1,5 @@
 name = "a13-4-5"
-defaultTargets = ["LeanStudy"]
+defaultTargets = ["A13Packing"]
 
 [[lean_lib]]
-name = "LeanStudy"
+name = "A13Packing"

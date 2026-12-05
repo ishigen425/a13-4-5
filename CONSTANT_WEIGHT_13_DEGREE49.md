@@ -87,7 +87,7 @@ pair degree at least 16 with one of them. When \(h\le4\), at
 least nine other points have degree at least 48 and one such
 pair has degree 17. When \(h\ge6\) the same six-point argument
 as at size 126 finds a pair of degree-49 points sharing at least
-16 blocks. [Lean arithmetic](LeanStudy/A13Structure.lean)
+16 blocks. [Lean arithmetic](A13Packing/A13Structure.lean)
 
 When there is exactly one degree-49 point at size 125, every
 other point has degree 48. For any fixed link at the degree-49

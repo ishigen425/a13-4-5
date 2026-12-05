@@ -1,5 +1,0 @@
-import LeanStudy.A13Degree48
-import LeanStudy.A13Structure
-import LeanStudy.A13Unique49
-import LeanStudy.ConstantWeight13
-import LeanStudy.SteinerLRAT

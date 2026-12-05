@@ -1,4 +1,4 @@
-import LeanStudy.SteinerDesign
+import A13Packing.SteinerDesign
 
 /-!
 # Constant-weight codes of length 13 and weight 5

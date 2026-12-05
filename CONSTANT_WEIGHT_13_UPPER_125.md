@@ -91,7 +91,7 @@ and through any one point.
 | 126 | 52,281,176 | 337,691 | 11,329,518 |
 
 Every shard exhausted its search. These searches use C++ and Python.
-[Lean checks the degree arithmetic](LeanStudy/A13Structure.lean).
+[Lean checks the degree arithmetic](A13Packing/A13Structure.lean).
 
 ## At size 125
 
@@ -179,7 +179,7 @@ orbit up to and including the one that brings their union to at least
 six points. Some point in that union has degree 48. Choose the first
 orbit containing such a point. After relabeling within it, its
 representative $q$ has degree 48 and every point of an earlier orbit
-has degree at most 47. The [incidence arithmetic](LeanStudy/A13Unique49.lean)
+has degree at most 47. The [incidence arithmetic](A13Packing/A13Unique49.lean)
 also gives the lower bound of 13 on pair degrees through $q$ using
 the bound of 35 on the part of its link avoiding the other point.
 
