@@ -16,6 +16,8 @@ The previously reported range was 123–129. [Token graphs of stars, Appendix B]
 
 ## Verification and replay
 
+Independent verification, audits, and pull requests are welcome for this AI-assisted (OpenAI Codex) work, including the exhaustive C++ searches for the upper bound and the Lean 4 checks of the construction and supporting lemmas.
+
 The project uses Lean 4.36.0, Python 3 with its standard library, Bash,
 GNU g++ with libstdc++ and C++20 support, ripgrep, and GNU core utilities.
 Some replays use the CaDiCaL executable supplied with Lean.
